@@ -20,7 +20,6 @@ Linkki python-flask server kansiooni users.metropolia.fi-palvelussa(https://user
 
 ## Mod 5
 Linkki JS-moduulin 5 kansiooni users.metropolia.fi-palvelussa(/)
-Olen tehnyt tehnyt tehtävät
-
-yht
+Olen tehnyt tehnyt tehtävät 1,2,3
+yht 10p.
  
