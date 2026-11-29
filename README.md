@@ -16,10 +16,8 @@ Olen tehnyt tehnyt tehtävät
 1(2p),2(2p),3(2p),4(2p),5(2p)
 yht 10p.
 ## Python-Flask  server
-Linkki python-flask server kansiooni users.metropolia.fi-palvelussa(/)
-Olen tehnyt tehnyt tehtävät
+Linkki python-flask server kansiooni users.metropolia.fi-palvelussa(https://users.metropolia.fi/~nicim/Python-Flask/)
 
-yht
 ## Mod 5
 Linkki JS-moduulin 5 kansiooni users.metropolia.fi-palvelussa(/)
 Olen tehnyt tehnyt tehtävät
